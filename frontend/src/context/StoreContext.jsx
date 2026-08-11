@@ -8,7 +8,7 @@ export const StoreContext = createContext(null);
 /* 2 Provider Component */
 const StoreContextProvider = (props) => {
 
-  const url = "https://food-dash-6jpi.onrender.com";
+  const url = "https://food-dash-api.onrender.com";
   const [token, setToken] = useState("");
 
   // ✅ ADDED: Global Cart State
